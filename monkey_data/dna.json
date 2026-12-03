@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "6b5999c307252477",
-  "dna_hash": "548ef660101dd520",
-  "mutation_count": 215,
+  "dna_hash": "85a6d14465642836",
+  "mutation_count": 217,
   "birth_timestamp": 998543,
   "traits": {
     "body_color": {
@@ -16,9 +16,9 @@
       "gene_sequence": "399185f3"
     },
     "accessory": {
-      "value": "none",
+      "value": "simple_hat",
       "rarity": "common",
-      "gene_sequence": "8f67e8db"
+      "gene_sequence": "ed716f46"
     },
     "pattern": {
       "value": "nebula",
@@ -31,9 +31,9 @@
       "gene_sequence": "b91761d7"
     },
     "special": {
-      "value": "transcendent",
+      "value": "godlike",
       "rarity": "legendary",
-      "gene_sequence": "954084d7"
+      "gene_sequence": "adefa377"
     }
   },
   "rarity_score": 38.333333333333336
