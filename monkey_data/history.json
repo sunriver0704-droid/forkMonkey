@@ -6191,6 +6191,22 @@
         "special": "mythical"
       },
       "story": "Your monkey evolved! Changes: special: godlike \u2192 mythical"
+    },
+    {
+      "timestamp": "2026-12-06T04:57:32.587499",
+      "dna_hash": "698b0dd9e84be80c",
+      "generation": 2,
+      "mutation_count": 221,
+      "rarity_score": 38.333333333333336,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "sleepy",
+        "accessory": "simple_hat",
+        "pattern": "nebula",
+        "background": "white",
+        "special": "mythical"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
