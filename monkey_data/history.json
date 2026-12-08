@@ -6223,6 +6223,22 @@
         "special": "mythical"
       },
       "story": "Your monkey evolved! Changes: face_expression: sleepy \u2192 happy"
+    },
+    {
+      "timestamp": "2026-12-08T09:06:47.398768",
+      "dna_hash": "e7dcfd4875fc8c94",
+      "generation": 2,
+      "mutation_count": 222,
+      "rarity_score": 38.333333333333336,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "happy",
+        "accessory": "simple_hat",
+        "pattern": "nebula",
+        "background": "white",
+        "special": "mythical"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
