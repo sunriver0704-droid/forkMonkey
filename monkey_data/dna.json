@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "6b5999c307252477",
-  "dna_hash": "703768a1f7f5ba80",
-  "mutation_count": 227,
+  "dna_hash": "b4db69990edb4398",
+  "mutation_count": 228,
   "birth_timestamp": 998543,
   "traits": {
     "body_color": {
@@ -21,9 +21,9 @@
       "gene_sequence": "8f67e8db"
     },
     "pattern": {
-      "value": "fractals",
+      "value": "flames",
       "rarity": "rare",
-      "gene_sequence": "0021f769"
+      "gene_sequence": "039bcf26"
     },
     "background": {
       "value": "white",
