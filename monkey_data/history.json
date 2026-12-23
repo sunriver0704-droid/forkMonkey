@@ -6463,6 +6463,22 @@
         "special": "godlike"
       },
       "story": "Your monkey evolved! Changes: accessory: none \u2192 bow"
+    },
+    {
+      "timestamp": "2026-12-23T04:07:23.540954",
+      "dna_hash": "b4db69990edb4398",
+      "generation": 2,
+      "mutation_count": 230,
+      "rarity_score": 38.333333333333336,
+      "traits": {
+        "body_color": "pink",
+        "face_expression": "happy",
+        "accessory": "none",
+        "pattern": "flames",
+        "background": "white",
+        "special": "godlike"
+      },
+      "story": "Your monkey evolved! Changes: accessory: bow \u2192 none"
     }
   ]
 }
